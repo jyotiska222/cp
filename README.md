@@ -1,1 +1,1 @@
-[Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpobfkfo) -> Install -> Right click on extention -> manage extention -> Allow user scripts -> then put CODE
+[Tampermonkey](https://chromewebstore.google.com/detail/tampermonkey/) -> Install -> Right click on extention -> manage extention -> Allow user scripts -> then put CODE
